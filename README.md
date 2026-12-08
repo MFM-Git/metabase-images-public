@@ -1,6 +1,6 @@
 # Imagens públicas do Metabase da MFM
 
-Imagens usadas nos painéis do Metabase do Grupo MFM, guardadas num repositório público para o Metabase poder exibi-las pelo endereço do arquivo.
+Imagens usadas nos painéis do Metabase do Grupo MFM. O repositório é público para que o Metabase consiga carregar cada imagem pelo link do arquivo.
 
 | Campo | Valor |
 |---|---|
@@ -21,7 +21,7 @@ Cada versão é uma tag anotada `vX.Y.Z` com uma release no GitHub, com as notas
 
 | Pasta | Para quê |
 |---|---|
-| `expedicao(stermax)/` | ícones e capas dos cartões do painel de expedição da Stermax (separação, coleta, nota fiscal e atrasos) |
+| `expedicao(stermax)/` | imagens dos cartões do painel de expedição da Stermax (separação, coleta, nota fiscal e atrasos) |
 
 ## Cuidados
 
